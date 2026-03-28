@@ -1,0 +1,14 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+
+# Local database and runtime artifacts
+*.log
+coverage/
+dist/
+build/
+
+# Editor and OS files
+.vscode/
+.idea/

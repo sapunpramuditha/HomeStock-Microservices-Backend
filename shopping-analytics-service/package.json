@@ -1,0 +1,31 @@
+{
+  "name": "shopping-analytics-service",
+  "version": "1.0.0",
+  "description": "HomeStock smart shopping list and analytics microservice",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "microservice",
+    "shopping-list",
+    "analytics",
+    "homestock"
+  ],
+  "author": "IT21296482",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
