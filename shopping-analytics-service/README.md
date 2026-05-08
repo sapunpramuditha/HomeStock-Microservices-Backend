@@ -23,9 +23,7 @@ This microservice covers Member 4 for the HomeStock assignment.
 
 1. Open a terminal in this folder:
 
-```bash
-cd "/Users/chanodyafernando/Downloads/MTIT 2/shopping-analytics-service"
-```
+
 
 2. Install dependencies:
 

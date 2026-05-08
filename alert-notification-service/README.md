@@ -23,7 +23,7 @@ This microservice covers Member 3 for the HomeStock assignment.
 1. Open a terminal in this folder:
 
 ```bash
-cd "/Users/chanodyafernando/Downloads/MTIT 2/alert-notification-service"
+cd "/Users/chanodyafernando/Downloads/HomeStock Microservices Backend/alert-notification-service"
 ```
 
 2. Install dependencies:
